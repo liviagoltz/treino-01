@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contador</title>
+    <style>
+        body{
+            background-color: pink;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            display: flex;
+            font-size: 35px;
+        }
+        p{
+            font-size: 80px;
+            margin: 0px;
+             justify-content: center;
+            display: flex;
+          
+        }
+        button{
+            font-size: 20px;
+            background-color: rgb(231, 90, 114);
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <h1>Contador</h1>
+        <p>0</p>
+        <button onclick="aumentar()">Mais</button>
+        <button onclick="diminuir()">Menos</button>
+        <button onclick="zerar()">Zerar</button>
+    </section>
+    <script>
+        let numero= 0
+        function aumentar(){
+            numero = numero + 1 
+            render()
+        }
+        
+          function diminuir(){
+            numero = numero - 1 
+            render()
+        }
+           function zerar(){
+            numero = numero - numero 
+            render()
+        }
+          function render(){
+           const p = document.querySelector('p')
+          p.innerText = numero 
+        }
+          render()
+    </script>
+</body>
+</html>
